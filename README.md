@@ -27,7 +27,7 @@ Developer: Yokai-001
 
 📂 Installation
 
-git clone https://github.com/Abdalhamed258/Tiktok_reporter.git
+git clone https://github.com/Yokai-001/Tiktok_reporter.git
 
 
 
